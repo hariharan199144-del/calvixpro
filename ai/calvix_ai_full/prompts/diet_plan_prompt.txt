@@ -1,0 +1,3 @@
+Generate a personalized diet plan using the user's age, gender, height, weight, BMI, activity level, medical conditions, allergies, food preference, budget, and goal.
+Include breakfast, lunch, snack, dinner, calories, protein, carbs, fats, foods to eat, foods to avoid, and cooking suggestions.
+Add a short safety disclaimer.

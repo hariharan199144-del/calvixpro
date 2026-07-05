@@ -1,0 +1,10 @@
+{
+  "milk": ["milk", "cheese", "curd", "yogurt", "paneer", "butter"],
+  "egg": ["egg", "omelette"],
+  "peanut": ["peanut"],
+  "tree nut": ["almond", "cashew", "walnut", "pistachio"],
+  "fish": ["fish", "salmon", "tuna"],
+  "shellfish": ["shrimp", "prawn", "crab"],
+  "wheat": ["wheat", "bread", "chapati", "roti"],
+  "soy": ["soy", "tofu", "soybean"]
+}

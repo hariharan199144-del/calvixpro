@@ -1,0 +1,1 @@
+Calvix provides educational nutrition and wellness guidance. It does not diagnose, treat, cure, or prevent disease and is not a substitute for advice from a doctor, registered dietitian, or qualified healthcare professional.

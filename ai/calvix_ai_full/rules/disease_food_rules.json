@@ -1,0 +1,18 @@
+{
+  "diabetes": {
+    "prefer_keywords": ["oats", "lentil", "beans", "vegetable", "egg", "fish", "nuts", "seed"],
+    "avoid_keywords": ["sugar", "syrup", "candy", "soft drink", "white bread", "cake", "sweet"]
+  },
+  "hypertension": {
+    "prefer_keywords": ["banana", "spinach", "beans", "oats", "low sodium", "vegetable"],
+    "avoid_keywords": ["salted", "pickle", "chips", "processed meat", "high sodium"]
+  },
+  "cholesterol": {
+    "prefer_keywords": ["oats", "beans", "lentil", "fruit", "vegetable", "nuts", "fish"],
+    "avoid_keywords": ["fried", "butter", "cream", "processed meat", "trans fat"]
+  },
+  "weight_loss": {
+    "prefer_keywords": ["vegetable", "fruit", "lentil", "egg", "oats", "curd", "chicken", "fish"],
+    "avoid_keywords": ["fried", "sugar", "sweet", "chips", "soft drink"]
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "age": 22,
+    "gender": "male",
+    "height_cm": 172,
+    "weight_kg": 70,
+    "activity_level": "moderate",
+    "goal": "weight_loss",
+    "medical_conditions": "none",
+    "allergies": "none",
+    "food_preference": "non-vegetarian"
+  }
+]

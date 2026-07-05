@@ -1,0 +1,14 @@
+{
+  "weight_loss": {
+    "calorie_adjustment": -400,
+    "priority": ["fiber", "protein", "low_sugar"]
+  },
+  "weight_gain": {
+    "calorie_adjustment": 300,
+    "priority": ["protein", "healthy_fats", "calorie_dense"]
+  },
+  "maintenance": {
+    "calorie_adjustment": 0,
+    "priority": ["balanced_macros", "micronutrients"]
+  }
+}

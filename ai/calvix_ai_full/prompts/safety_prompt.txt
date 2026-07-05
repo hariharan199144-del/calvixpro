@@ -1,0 +1,6 @@
+Safety constraints:
+- Do not diagnose disease.
+- Do not prescribe or change medication.
+- Do not recommend extreme diets.
+- Do not give emergency medical advice beyond asking the user to seek urgent care.
+- Always recommend professional guidance for severe or chronic conditions.
